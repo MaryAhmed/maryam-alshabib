@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Salmverse Specific Utilities */
+  --color-salmverse-dark: #250e2c;
+  --color-salmverse-purple: #837ab6;
+  --color-salmverse-muted-purple: #9d85b6;
+  --color-salmverse-mauve: #cc8db3;
+  --color-salmverse-pink: #f6a5c0;
+  --color-salmverse-light-pink: #f7c2ca;
+
+  /* Font Families */
+  --font-inter: "Inter", sans-serif;
+  --font-tajawal: "Tajawal", sans-serif;
+}
+
+/*
+  The default border color has changed to `currentColor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
+
+@layer base {
+  :root {
+    /* LIGHT MODE (Danah Inspired Glass/Clean) */
+    --background: #fdfcff;
+    --foreground: #250e2c;
+    --card: rgba(255, 255, 255, 0.7);
+    --card-foreground: #250e2c;
+    --popover: rgba(255, 255, 255, 0.9);
+    --popover-foreground: #250e2c;
+    --primary: #f7c2ca;
+    --primary-foreground: #250e2c;
+    --secondary: #f6a5c0;
+    --secondary-foreground: #250e2c;
+    --muted: #fdfcff;
+    --muted-foreground: #837ab6;
+    --accent: #f7c2ca;
+    --accent-foreground: #250e2c;
+    --destructive: #ef4444;
+    --destructive-foreground: #fafafa;
+    --border: rgba(204, 141, 179, 0.2);
+    --input: rgba(204, 141, 179, 0.2);
+    --ring: #f7c2ca;
+    --radius: 1rem;
+  }
+
+  .dark {
+    /* DARK MODE (Gerold Inspired Tech/Glow) */
+    --background: #0b0e14;
+    --foreground: #fdfcff;
+    --card: rgba(37, 14, 44, 0.5);
+    --card-foreground: #fdfcff;
+    --popover: rgba(37, 14, 44, 0.8);
+    --popover-foreground: #fdfcff;
+    --primary: #837ab6;
+    --primary-foreground: #ffffff;
+    --secondary: #9d85b6;
+    --secondary-foreground: #ffffff;
+    --muted: #1a1025;
+    --muted-foreground: #cc8db3;
+    --accent: #837ab6;
+    --accent-foreground: #ffffff;
+    --destructive: #7f1d1d;
+    --destructive-foreground: #fafafa;
+    --border: rgba(131, 122, 182, 0.3);
+    --input: rgba(131, 122, 182, 0.3);
+    --ring: #837ab6;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground transition-colors duration-500 min-h-screen relative overflow-x-hidden;
+  }
+}
+
+/* Glassmorphism utilities */
+@layer utilities {
+  .glass-panel {
+    @apply bg-card backdrop-blur-xl border border-border shadow-[0_8px_32px_0_rgba(131,122,182,0.1)] dark:shadow-[0_8px_32px_0_rgba(37,14,44,0.4)];
+  }
+  
+  .glass-panel-hover {
+    @apply bg-card backdrop-blur-xl border border-border shadow-[0_8px_32px_0_rgba(131,122,182,0.1)] dark:shadow-[0_8px_32px_0_rgba(37,14,44,0.4)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_40px_0_rgba(131,122,182,0.2)] dark:hover:shadow-[0_12px_40px_0_rgba(131,122,182,0.3)] hover:border-primary/50;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary;
+  }
+}
