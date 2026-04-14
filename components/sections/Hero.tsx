@@ -68,10 +68,13 @@ export function Hero({ translations }: HeroProps) {
       >
         <div className="absolute inset-0 rounded-3xl bg-gradient-to-tr from-primary to-secondary blur-2xl opacity-40 mix-blend-screen animate-pulse-slow"></div>
         <div className="relative w-full h-full rounded-3xl glass-panel p-2 shadow-2xl overflow-hidden border border-white/20 dark:border-white/10">
-          <div className="w-full h-full rounded-2xl overflow-hidden bg-muted flex items-center justify-center">
-             {/* Note: Placeholder until the actual image is given */}
-             <div className="text-muted-foreground text-sm font-medium absolute z-10 drop-shadow-md">[Profile Image]</div>
-             <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop" alt="Profile" className="object-cover w-full h-full opacity-60 dark:opacity-80" />
+          <div className="w-full h-full rounded-2xl overflow-hidden bg-muted relative group">
+             <img 
+               src="/profile.jpg" 
+               alt="Maryam Profile" 
+               className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500" 
+             />
+             <div className="absolute inset-0 rounded-2xl ring-1 ring-white/10 pointer-events-none group-hover:ring-primary/30 transition-colors duration-500"></div>
           </div>
         </div>
       </motion.div>

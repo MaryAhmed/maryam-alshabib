@@ -12,6 +12,7 @@
     "about": "About Me",
     "skills": "Skills",
     "projects": "Projects",
+    "certificates": "Certificates",
     "contact": "Contact"
   },
   "About": {
@@ -33,20 +34,132 @@
   "Projects": {
     "title": "Recent Projects",
     "subtitle": "A collection of my latest work bridging design and functional software.",
-    "mirsallX": "MirsallX: AI-Powered Delivery Optimization",
-    "nonOil": "Non-Oil Exports Forecasting",
-    "movieBooking": "Movie Booking System",
-    "underEngineering": "[Project Under Engineering...]",
+    "viewProject": "View Details",
     "stayTuned": "Stay Tuned",
-    "viewProject": "View Details"
+    "close": "Close Details",
+    "techStack": "Tech Stack",
+    "highlights": "Technical Highlights",
+    "rolePrefix": "Role: ",
+    "items": {
+      "1": {
+        "title": "MirsalX: AI-Powered Delivery Optimization",
+        "role": "Full Stack Developer",
+        "description": "AI-based system for optimizing delivery routes using real-time data.",
+        "h1": "Engineered real-time route optimization using machine learning algorithms.",
+        "h2": "Integrated live GPS tracking and dynamic map rendering for couriers.",
+        "h3": "Built a scalable architecture connecting web dashboards with mobile clients.",
+        "tech": "Python, React, Flutter, Firebase, Mapbox"
+      },
+      "2": {
+        "title": "Non-Oil Exports Forecasting",
+        "role": "Research Project",
+        "description": "Machine learning models to predict non-oil exports using economic data.",
+        "h1": "Developed predictive machine learning models to analyze economic shifts.",
+        "h2": "Performed complex data cleaning and feature engineering on massive datasets.",
+        "h3": "Evaluated indicator correlations to deliver actionable economic insights.",
+        "tech": "Python, Pandas, Scikit-learn, Jupyter"
+      },
+      "3": {
+        "title": "Movie Booking System",
+        "role": "Full Stack Developer",
+        "description": "Web-based system for browsing movies and managing bookings.",
+        "h1": "Designed a robust user authentication and role-based access system.",
+        "h2": "Implemented dynamic, real-time seat selection and ticket generation.",
+        "h3": "Created an intuitive admin dashboard for scheduling and content management.",
+        "tech": "ASP.NET Core, C#, Entity Framework, SQL Server"
+      },
+      "4": {
+        "title": "Web PHP Ordering System",
+        "role": "Full Stack Developer",
+        "description": "Online ordering system for managing product and flower requests.",
+        "h1": "Built a responsive online storefront optimized for conversion.",
+        "h2": "Developed a comprehensive inventory and order management backend.",
+        "h3": "Structured secure checkout workflows and automated status updates.",
+        "tech": "PHP, MySQL, JavaScript, HTML/CSS"
+      },
+      "5": {
+        "title": "Train System (RSA)",
+        "role": "Software Engineering Project",
+        "description": "Web-based railway booking interface focused on usability and flow.",
+        "h1": "Designed an intuitive booking flow localized for Saudi Arabian routes.",
+        "h2": "Structured responsive layouts to handle complex, dynamic schedule displays.",
+        "h3": "Applied strict software engineering best practices for UI architecture.",
+        "tech": "Next.js, React, Tailwind CSS, TypeScript"
+      },
+      "6": {
+        "title": "Hospital Database System",
+        "role": "Database Project",
+        "description": "Relational database system for managing hospital operations.",
+        "h1": "Designed comprehensive ER diagrams bridging patient and medical staff entities.",
+        "h2": "Authored optimized, complex SQL queries for operational reporting.",
+        "h3": "Ensured strict data integrity through rigorous schema normalization.",
+        "tech": "SQL, Relational Database Design, MySQL"
+      },
+      "7": {
+        "title": "TMDB Movies Data Analysis",
+        "role": "Data Science Project",
+        "description": "Data analysis project exploring movie trends and predictions.",
+        "h1": "Aggregated and sanitized large-scale datasets from the TMDB API.",
+        "h2": "Visualized box office performance, genre popularity, and historical trends.",
+        "h3": "Applied statistical analysis to identify key factors in commercial success.",
+        "tech": "Python, Pandas, Matplotlib, Seaborn"
+      },
+      "8": {
+        "title": "QuickER – Hospital Emergency UI/UX",
+        "role": "UI/UX Design",
+        "description": "Mobile UI design for an emergency healthcare system.",
+        "h1": "Created high-fidelity user flows focused on rapid patient response.",
+        "h2": "Streamlined the medical intake process for critical emergency scenarios.",
+        "h3": "Designed accessible, high-contrast interfaces for high-stress environments.",
+        "tech": "Figma, Prototyping, User Research"
+      },
+      "9": {
+        "title": "ClassDojo App (Advanced Software Engineering)",
+        "role": "Software Engineering Project",
+        "description": "Classroom management system focusing on user interaction and structured system design.",
+        "h1": "Designed mobile UI/UX interfaces for multiple user roles (Student, Teacher, Parent).",
+        "h2": "Created UML diagrams (Use Case, Sequence, Activity) to model system behavior.",
+        "h3": "Defined system modules and interactions for scalable classroom management.",
+        "tech": "UI/UX Design, UML, System Analysis & Design"
+      }
+    }
   },
-  "Credentials": {
-    "title": "Global Credentials",
-    "ibm": "IBM Data Science",
-    "nvidia": "NVIDIA Neural Networks",
-    "michigan": "University of Michigan Python",
-    "deeplearning": "DeepLearning.AI",
-    "sdaia": "SDAIA Bootcamps"
+  "Certificates": {
+    "title": "Certificates & Achievements",
+    "subtitle": "Continuous learning and global credentials powering my technical journey.",
+    "filters": {
+      "all": "All",
+      "ai": "AI & Data",
+      "programming": "Programming & Web",
+      "design": "UI/UX & Design",
+      "other": "Others"
+    },
+    "viewMore": "View Details",
+    "showMore": "Show More",
+    "showLess": "Show Less",
+    "items": {
+      "1": { "title": "Mathematics for Machine Learning and Data Science", "provider": "DeepLearning.AI", "category": "AI / Data Science", "filter": "ai" },
+      "2": { "title": "Linear Algebra for Machine Learning and Data Science", "provider": "DeepLearning.AI", "category": "AI / Data Science", "filter": "ai" },
+      "3": { "title": "Calculus for Machine Learning and Data Science", "provider": "DeepLearning.AI", "category": "AI / Data Science", "filter": "ai" },
+      "4": { "title": "Probability & Statistics for Machine Learning", "provider": "DeepLearning.AI", "category": "AI / Data Science", "filter": "ai" },
+      "5": { "title": "Improving Deep Neural Networks", "provider": "DeepLearning.AI", "category": "Deep Learning", "filter": "ai" },
+      "6": { "title": "Supervised Machine Learning: Regression", "provider": "IBM", "category": "Machine Learning", "filter": "ai" },
+      "7": { "title": "Exploratory Data Analysis for Machine Learning", "provider": "IBM", "category": "Data Analysis", "filter": "ai" },
+      "8": { "title": "Python Classes and Inheritance", "provider": "University of Michigan", "category": "Programming", "filter": "programming" },
+      "9": { "title": "Python Functions, Files, and Dictionaries", "provider": "University of Michigan", "category": "Programming", "filter": "programming" },
+      "10": { "title": "Data Collection and Processing with Python", "provider": "University of Michigan", "category": "Data Science", "filter": "ai" },
+      "11": { "title": "Introduction to Data Science in Python", "provider": "University of Michigan", "category": "Data Science", "filter": "ai" },
+      "12": { "title": "Fundamentals of Deep Learning", "provider": "NVIDIA", "category": "Deep Learning", "filter": "ai" },
+      "13": { "title": "Fundamentals of Artificial Intelligence", "provider": "SDAIA", "category": "AI", "filter": "ai" },
+      "14": { "title": "AI & Design Workshop", "provider": "SDC", "category": "AI / UI", "filter": "design" },
+      "15": { "title": "Web Interfaces using Bootstrap", "provider": "KFU Peer Tutoring", "category": "Web Development", "filter": "programming" },
+      "16": { "title": "Framer Workshop (Assistant + Attendance)", "provider": "AIP Club", "category": "UI/UX", "filter": "design" },
+      "17": { "title": "Python Basics", "provider": "University of Michigan", "category": "Programming", "filter": "programming" },
+      "18": { "title": "Intro to Java: Quiz App", "provider": "IAU", "category": "Programming", "filter": "programming" },
+      "19": { "title": "AI Bootcamp", "provider": "ASME", "category": "AI", "filter": "ai" },
+      "20": { "title": "HPC Saudi Certificate of Appreciation", "provider": "IAU", "category": "Achievement", "filter": "other" },
+      "21": { "title": "McKinsey Forward Program", "provider": "McKinsey", "category": "Professional Development", "filter": "other" }
+    }
   },
   "Contact": {
     "title": "Let's Collaborate",

@@ -3,16 +3,23 @@
 import { useTranslations, useLocale } from 'next-intl';
 import { Link, usePathname } from '@/i18n/routing';
 import { Moon, Sun, Globe } from 'lucide-react';
-import { useThemeStore } from '@/store/themeStore';
+import { useTheme } from 'next-themes';
+import { useEffect, useState } from 'react';
 
 export function Navbar() {
   const t = useTranslations('Navigation');
   const pathname = usePathname();
   const currentLocale = useLocale();
-  const { theme, setTheme } = useThemeStore();
+  const { theme, setTheme, systemTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const toggleTheme = () => {
-    setTheme(theme === 'dark' ? 'light' : 'dark');
+    const currentTheme = theme === 'system' ? systemTheme : theme;
+    setTheme(currentTheme === 'dark' ? 'light' : 'dark');
   };
 
   return (
@@ -25,6 +32,7 @@ export function Navbar() {
         <Link href="#about" className="hover:text-primary transition-colors">{t('about')}</Link>
         <Link href="#skills" className="hover:text-primary transition-colors">{t('skills')}</Link>
         <Link href="#projects" className="hover:text-primary transition-colors">{t('projects')}</Link>
+        <Link href="#certificates" className="hover:text-primary transition-colors">{t('certificates')}</Link>
         <Link href="#contact" className="hover:text-primary transition-colors">{t('contact')}</Link>
       </div>
 
@@ -45,7 +53,13 @@ export function Navbar() {
           className="p-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors"
           aria-label="Toggle Theme"
         >
-          {theme === 'dark' ? <Sun className="w-5 h-5 text-yellow-300" /> : <Moon className="w-5 h-5 text-slate-700" />}
+          {mounted ? (
+            (theme === 'dark' || (theme === 'system' && systemTheme === 'dark')) 
+              ? <Sun className="w-5 h-5 text-yellow-300" /> 
+              : <Moon className="w-5 h-5 text-slate-700" />
+          ) : (
+            <div className="w-5 h-5" />
+          )}
         </button>
       </div>
     </nav>
